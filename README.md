@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35655831/README.md)# ISY503 Assessment 3 – Review Sentiment Analyser (NLP)
+# ISY503 Assessment 3 – Review Sentiment Analyser (NLP)
 
 **Team:** Yuvraj Singh (A00231274) · Sheetal (A00232360)
 **Subject:** ISY503 Intelligent Systems, Torrens University Australia
@@ -95,4 +95,3 @@ training loss kept falling (overfitting), so the epoch-1 checkpoint is the one s
 * Clark, K., Luong, M.-T., Le, Q. V., & Manning, C. D. (2020). ELECTRA: Pre-training text encoders as discriminators rather than generators. *International Conference on Learning Representations (ICLR)*.
 * Wolf, T., et al. (2020). Transformers: State-of-the-art natural language processing. *Proceedings of EMNLP 2020: System Demonstrations*, 38–45.
 * Paszke, A., et al. (2019). PyTorch: An imperative style, high-performance deep learning library. *NeurIPS 32*.
-
