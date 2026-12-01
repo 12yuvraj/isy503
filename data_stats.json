@@ -1,0 +1,22 @@
+{
+  "loaded_labeled": 8000,
+  "loaded_weak": 64679,
+  "duplicates_removed": 148,
+  "too_short_removed": 19,
+  "too_long_removed": 4,
+  "weak_too_short_removed": 170,
+  "weak_duplicates_removed": 6782,
+  "weak_too_long_removed": 60,
+  "weak_conflicting_labels_removed": 2,
+  "after_outliers_labeled": 7829,
+  "weak_after_balance": 17402,
+  "train_samples": 41205,
+  "val_samples": 4573,
+  "test_samples": 1565,
+  "test_title_samples": 1464,
+  "vocab_size": 30000,
+  "train_positive": 20719,
+  "train_negative": 20486,
+  "median_review_tokens": 92,
+  "p90_review_tokens": 295
+}
