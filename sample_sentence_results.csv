@@ -1,0 +1,41 @@
+text,type,expected,predicted,p_positive,correct
+"This blender is amazing, it crushes ice in seconds.",in-domain,Positive,Positive review,0.978,1
+"Best book I have read all year, I could not put it down.",in-domain,Positive,Positive review,0.976,1
+The headphones sound fantastic and the battery lasts forever.,in-domain,Positive,Positive review,0.956,1
+"Great movie, the acting was superb and the story kept me hooked.",in-domain,Positive,Positive review,0.967,1
+"Excellent quality knife set, very sharp and well balanced.",in-domain,Positive,Positive review,1.000,1
+I love this product and would definitely buy it again.,in-domain,Positive,Positive review,0.999,1
+"Works perfectly, highly recommended.",in-domain,Positive,Positive review,1.000,1
+A wonderful read for anyone who loves history.,in-domain,Positive,Positive review,0.998,1
+The DVD arrived quickly and the picture quality is stunning.,in-domain,Positive,Positive review,0.717,1
+"Five stars, worth every penny.",in-domain,Positive,Positive review,0.992,1
+"This toaster broke after two days, total waste of money.",in-domain,Negative,Negative review,0.000,1
+"The worst book I have ever read, boring and poorly written.",in-domain,Negative,Negative review,0.000,1
+The charger stopped working within a week. Very disappointed.,in-domain,Negative,Negative review,0.001,1
+"Terrible movie, I want my two hours back.",in-domain,Negative,Negative review,0.001,1
+The pan scratches easily and the handle came loose.,in-domain,Negative,Negative review,0.225,1
+"Do not buy this, it is cheap junk.",in-domain,Negative,Negative review,0.000,1
+"Returned it immediately, it never worked.",in-domain,Negative,Negative review,0.007,1
+The plot was predictable and the characters were flat.,in-domain,Negative,Negative review,0.019,1
+Poor customer service and a defective product.,in-domain,Negative,Negative review,0.000,1
+One star. Fell apart the first time I used it.,in-domain,Negative,Negative review,0.075,1
+"This is not bad at all, I am pleasantly surprised.",negation,Positive,Positive review,0.620,1
+"I was not disappointed, it does everything it promises.",negation,Positive,Positive review,0.793,1
+This is not good.,negation,Negative,Negative review,0.000,1
+I would not recommend this to anyone.,negation,Negative,Negative review,0.002,1
+It is not worth the price.,negation,Negative,Negative review,0.001,1
+I expected it to be terrible but it turned out great.,contrast,Positive,Negative review,0.347,0
+It looks nice but it stopped working after a month.,contrast,Negative,Negative review,0.001,1
+The food at this restaurant was delicious and the staff were friendly.,out-of-domain,Positive,Positive review,0.763,1
+Our hotel room was dirty and the staff were rude.,out-of-domain,Negative,Negative review,0.064,1
+"This app is fast, simple and really useful.",out-of-domain,Positive,Positive review,0.998,1
+The app keeps crashing and deleted all my data.,out-of-domain,Negative,Positive review,0.985,0
+The service was slow and the coffee was cold.,out-of-domain,Negative,Negative review,0.390,1
+"Fantastic holiday, we had a wonderful time.",out-of-domain,Positive,Positive review,0.993,1
+The course was well organised and the teacher was excellent.,out-of-domain,Positive,Positive review,0.996,1
+"Awful experience, I will never shop here again.",out-of-domain,Negative,Negative review,0.030,1
+"Ths is an excelent product, realy happy with it.",spelling,Positive,Positive review,1.000,1
+"Very dissapointed, the quality is horible.",spelling,Negative,Negative review,0.000,1
+I love it!,short,Positive,Positive review,0.996,1
+Waste of money.,short,Negative,Negative review,0.000,1
+Highly disappointing.,short,Negative,Negative review,0.003,1
